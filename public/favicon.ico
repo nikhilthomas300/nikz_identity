@@ -1,0 +1,12 @@
+<!-- Favicon -->
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="32" height="32" rx="8" fill="url(#gradient)"/>
+<circle cx="16" cy="12" r="4" fill="white"/>
+<path d="M16 18C12.686 18 10 19.343 10 21V22C10 22.552 10.448 23 11 23H21C21.552 23 22 22.552 22 22V21C22 19.343 19.314 18 16 18Z" fill="white"/>
+<defs>
+<linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+<stop stop-color="#667eea"/>
+<stop offset="1" stop-color="#764ba2"/>
+</linearGradient>
+</defs>
+</svg>

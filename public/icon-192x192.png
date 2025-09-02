@@ -1,0 +1,12 @@
+<!-- Temporary placeholder icon - replace with actual icons -->
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="192" height="192" rx="32" fill="url(#gradient)"/>
+<path d="M96 60C110.359 60 122 71.641 122 86C122 100.359 110.359 112 96 112C81.641 112 70 100.359 70 86C70 71.641 81.641 60 96 60Z" fill="white"/>
+<path d="M96 120C73.909 120 56 130.954 56 144V148C56 150.209 57.791 152 60 152H132C134.209 152 136 150.209 136 148V144C136 130.954 118.091 120 96 120Z" fill="white"/>
+<defs>
+<linearGradient id="gradient" x1="0" y1="0" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+<stop stop-color="#667eea"/>
+<stop offset="1" stop-color="#764ba2"/>
+</linearGradient>
+</defs>
+</svg>

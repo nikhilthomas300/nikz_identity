@@ -1,0 +1,63 @@
+{
+  "name": "NikZ Identity - Digital Business Card",
+  "short_name": "NikZ Identity",
+  "description": "Create and share your professional digital identity with QR codes",
+  "theme_color": "#2563eb",
+  "background_color": "#eef4ff",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-256x256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "View QR Code",
+      "short_name": "QR Code",
+      "description": "View your QR code",
+      "url": "/?tab=qr",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Edit Profile",
+      "short_name": "Edit",
+      "description": "Edit your profile",
+      "url": "/?tab=edit",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "categories": ["business", "networking", "productivity"],
+  "lang": "en-US",
+  "dir": "ltr"
+}
